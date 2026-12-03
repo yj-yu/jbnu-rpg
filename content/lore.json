@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "신정문 기와지붕 보면 여기가 전주구나 싶어요.",
+   "en": "The tiled roof of the new main gate reminds me I'm in Jeonju."
+  },
+  {
+   "t": "새 정문은 풍남문이랑 만화루를 새롭게 풀어서 지었대요.",
+   "en": "They say the new main gate reinterprets Pungnammun and Manhwaru."
+  },
+  {
+   "t": "수업 사이에 건지산 숲길 한 바퀴 걷는 게 제 낙이에요.",
+   "en": "Walking a loop of the Geonjisan forest trail between classes is my joy."
+  },
+  {
+   "t": "건지산 편백 숲에 들어가면 공기가 달라요.",
+   "en": "The air changes once you step into the Geonjisan cypress forest."
+  },
+  {
+   "t": "건지대동제 때는 잔디밭이 그대로 무대가 돼요.",
+   "en": "During Geonji Daedongje, the lawn becomes the stage."
+  },
+  {
+   "t": "학교 상징이 표범이래요. 조각상 앞에서 사진 한 장 찍어 가세요.",
+   "en": "The school symbol is the leopard. Grab a photo by the statue."
+  },
+  {
+   "t": "힐링숲은 담장을 허물고 만든 곳이라 동네 분들도 많이 쉬러 와요.",
+   "en": "The Healing Forest replaced a wall, so lots of neighbors come to rest."
+  },
+  {
+   "t": "여름엔 배롱나무연못 가 보세요. 꽃이 물가에 잔뜩 피어요.",
+   "en": "Visit the Crape Myrtle Pond in summer. Flowers bloom all along the water."
+  },
+  {
+   "t": "구 본관이랑 옛 도서관이 같은 날 문화재가 됐대요. 건물도 동기가 있네요.",
+   "en": "The old main building and the old library became heritage sites on the same day. Buildings have classmates too."
+  },
+  {
+   "t": "주말엔 한옥마을까지 버스로 가요. 친구 오면 꼭 데려가요.",
+   "en": "On weekends I take the bus to the Hanok Village. I always bring visiting friends."
+  },
+  {
+   "t": "캠퍼스가 넓어서 건물 사이를 옮겨 다니다 보면 하루 만 보는 금방이에요.",
+   "en": "The campus is so big that hopping between buildings gets me ten thousand steps fast."
+  },
+  {
+   "t": "자유, 정의, 창조. 오늘 과제에는 창조가 좀 필요해요.",
+   "en": "Freedom, justice, creation. Today's assignment needs some creation."
+  },
+  {
+   "t": "캠퍼스 수목원은 학생만 쓰는 데가 아니래요. 그래서 더 좋아요.",
+   "en": "The Campus Arboretum isn't just for students. That's what I like about it."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관",
+   "t": "중앙도서관 창가 자리는 건지산 풍경 보면서 공부할 수 있어요.",
+   "en": "Window seats in the Central Library come with a Geonjisan view."
+  },
+  {
+   "rx": "자연사 ?박물관",
+   "t": "자연사박물관 표본 구경하다가 수업 늦을 뻔했어요.",
+   "en": "I almost missed class looking at specimens in the Natural History Museum."
+  },
+  {
+   "rx": "전북대학교박물관",
+   "t": "박물관에서 학교 옛날 사진을 봤는데 지금이랑 완전 달라요.",
+   "en": "I saw old campus photos in the museum. Totally different from now."
+  },
+  {
+   "rx": "신정문",
+   "t": "이 문은 낮에도 예쁘지만 해 질 녘에 보면 더 예뻐요.",
+   "en": "This gate is pretty by day, but even better at sunset."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞 길은 수강 정정 기간에 유난히 붐벼요.",
+   "en": "The road by the University Headquarters gets crowded during add-drop week."
+  },
+  {
+   "rx": "후생관",
+   "t": "후생관 점심 줄은 길어도 금방 줄어요. 손이 정말 빠르시거든요.",
+   "en": "The lunch line at Husaenggwan is long but moves fast. The kitchen crew is quick."
+  },
+  {
+   "rx": "참빛관|새빛관|한빛관|대동관|평화관|진수당",
+   "t": "생활관에서 건지산까지 걸어서 금방이라 아침 산책하기 좋아요.",
+   "en": "Geonjisan is a short walk from the dorms, perfect for a morning stroll."
+  }
+ ]
+}
