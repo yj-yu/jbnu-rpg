@@ -115,7 +115,7 @@
      "t": "후생관에서 첫 학식(E)",
      "say": "식판을 들고 자리를 찾는다. 이제 조금 이 학교 사람이 된 기분이다.",
      "en": {
-      "t": "First cafeteria meal near 후생관 (E)",
+      "t": "First cafeteria meal near Husaeng Hall (E)",
       "say": "Tray in hand, you look for a seat. You feel a little more like you belong here."
      }
     }
@@ -138,7 +138,7 @@
      "t": "공과대학 7호관 연구실 출근(E)",
      "say": "밤새 돌린 실험 결과가 나왔다. 그래프가 생각보다 예쁘다.",
      "en": {
-      "t": "Head to the lab at 공과대학 7호관 (E)",
+      "t": "Head to the lab at College of Engineering Bldg 7 (E)",
       "say": "The overnight run finished. The graph looks better than expected."
      }
     },
@@ -156,7 +156,7 @@
      "t": "전북대학교 합동연구동에서 장비 예약 확인(E)",
      "say": "예약 시간표 옆에 누군가 \"오늘도 화이팅\"이라고 적어 두었다.",
      "en": {
-      "t": "Check the equipment booking at 전북대학교 합동연구동 (E)",
+      "t": "Check the equipment booking at JBNU Joint Research Building (E)",
       "say": "Someone wrote \"you got this\" next to the booking sheet."
      }
     },
@@ -165,7 +165,7 @@
      "t": "진수당에서 늦은 점심(E)",
      "say": "식판을 들고 앉으니 오늘 처음으로 휴대폰을 내려놓는다.",
      "en": {
-      "t": "Late lunch at 진수당 (E)",
+      "t": "Late lunch at Jinsudang Hall (E)",
       "say": "Tray in hand, you put your phone down for the first time today."
      }
     },
@@ -224,7 +224,7 @@
      "t": "전대학술문화관에서 손님 맞이(E)",
      "say": "행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
      "en": {
-      "t": "Welcome guests at 전대학술문화관 (E)",
+      "t": "Welcome guests at Jeondae Academic and Cultural Center (E)",
       "say": "The event ended without a hitch. Making it hitch-free was the real job."
      }
     }
