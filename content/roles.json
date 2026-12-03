@@ -1,0 +1,284 @@
+{
+ "note": "역할별 이야기 길과 명소. 사실은 facts.json 과 같은 출처(docs/CONTENT.md), 나머지 장면은 지어낸 이야기. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "신정문",
+   "r": 26,
+   "d": "기와지붕을 얹은 한옥 정문. 사진 찍는 사람이 늘 몇 명 있다.",
+   "en": {
+    "n": "New Main Gate",
+    "d": "A hanok gate under a tiled roof. There are always a few people taking photos."
+   },
+   "c": [
+    -324,
+    562
+   ]
+  },
+  {
+   "id": "leopard",
+   "n": "표범상",
+   "r": 22,
+   "d": "학교 상징 표범 조각상. 시험 전날 쓰다듬고 가는 학생도 있다고 한다.",
+   "en": {
+    "n": "Leopard Statue",
+    "d": "The school's leopard statue. Some students give it a pat before an exam."
+   },
+   "c": [
+    -372,
+    313
+   ]
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "area_t": "pitch",
+   "c": [
+    0,
+    0
+   ],
+   "area": "운동장",
+   "r": 40,
+   "d": "체육대회와 축제가 열리는 운동장.",
+   "en": {
+    "n": "Main Field",
+    "d": "The field where sports day and festivals happen."
+   }
+  },
+  {
+   "id": "peak",
+   "n": "건지산 숲길",
+   "area": "건지산",
+   "c": [
+    600,
+    -700
+   ],
+   "r": 45,
+   "d": "캠퍼스 뒤 건지산 숲. 나무 사이로 바람이 시원하다.",
+   "en": {
+    "n": "Geonjisan Forest Trail",
+    "d": "The Geonjisan woods behind campus. The breeze between the trees is cool."
+   }
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 전북대 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the JBNU campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "신정문에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the New Main Gate",
+      "say": "First week of school. Today you try walking without a map app."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at Jeonbuk National University Head Office (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "b": "중앙도서관",
+     "t": "중앙도서관 열람실 구경(E)",
+     "say": "조용한 열람실. 시험 기간에는 빈자리 찾기도 퀘스트라고 선배가 말했다.",
+     "en": {
+      "t": "See the reading room at JBNU Central Library (E)",
+      "say": "A quiet reading room. A senior said finding a seat at exam time is its own quest."
+     }
+    },
+    {
+     "spot": "leopard",
+     "t": "표범상에서 잠깐 쉬기",
+     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "en": {
+      "t": "Take a break at the Leopard Statue",
+      "say": "On a bench you flip through the club flyers you collected."
+     }
+    },
+    {
+     "b": "후생관",
+     "t": "후생관에서 첫 학식(E)",
+     "say": "식판을 들고 자리를 찾는다. 이제 조금 이 학교 사람이 된 기분이다.",
+     "en": {
+      "t": "First cafeteria meal near 후생관 (E)",
+      "say": "Tray in hand, you look for a seat. You feel a little more like you belong here."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 180,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and library."
+   },
+   "steps": [
+    {
+     "b": "공과대학 7호관",
+     "t": "공과대학 7호관 연구실 출근(E)",
+     "say": "밤새 돌린 실험 결과가 나왔다. 그래프가 생각보다 예쁘다.",
+     "en": {
+      "t": "Head to the lab at 공과대학 7호관 (E)",
+      "say": "The overnight run finished. The graph looks better than expected."
+     }
+    },
+    {
+     "b": "중앙도서관",
+     "t": "중앙도서관에서 참고문헌 찾기(E)",
+     "say": "찾던 논문이 서가 맨 아래 칸에 있다. 오늘 운이 좋다.",
+     "en": {
+      "t": "Find references at JBNU Central Library (E)",
+      "say": "The paper you needed is on the bottom shelf. Lucky day."
+     }
+    },
+    {
+     "b": "전북대학교 합동연구동",
+     "t": "전북대학교 합동연구동에서 장비 예약 확인(E)",
+     "say": "예약 시간표 옆에 누군가 \"오늘도 화이팅\"이라고 적어 두었다.",
+     "en": {
+      "t": "Check the equipment booking at 전북대학교 합동연구동 (E)",
+      "say": "Someone wrote \"you got this\" next to the booking sheet."
+     }
+    },
+    {
+     "b": "진수당",
+     "t": "진수당에서 늦은 점심(E)",
+     "say": "식판을 들고 앉으니 오늘 처음으로 휴대폰을 내려놓는다.",
+     "en": {
+      "t": "Late lunch at 진수당 (E)",
+      "say": "Tray in hand, you put your phone down for the first time today."
+     }
+    },
+    {
+     "spot": "peak",
+     "t": "건지산 숲길에서 머리 식히기",
+     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "en": {
+      "t": "Clear your head at the Geonjisan Forest Trail",
+      "say": "Some fresh air, and a lead on the stuck problem comes to you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 160,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event prep meeting at Jeonbuk National University Head Office (E)",
+      "say": "Seating, signs, even a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "신정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the signs at the New Main Gate",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "b": "삼성문화회관",
+     "t": "삼성문화회관 음향과 조명 점검(E)",
+     "say": "마이크 테스트, 하나 둘. 무대 뒤 스태프들과 눈인사를 나눈다.",
+     "en": {
+      "t": "Check sound and lights at Jeonbuk National University Cultural Centre (E)",
+      "say": "Mic check, one, two. You nod to the crew backstage."
+     }
+    },
+    {
+     "b": "전대학술문화관",
+     "t": "전대학술문화관에서 손님 맞이(E)",
+     "say": "행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Welcome guests at 전대학술문화관 (E)",
+      "say": "The event ended without a hitch. Making it hitch-free was the real job."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hiker",
+   "icon": "🌲",
+   "n": "건지산 산책객",
+   "d": "전주 시민. 캠퍼스를 지나 건지산 숲길로 간다.",
+   "color": "#c0562b",
+   "xp": 150,
+   "en": {
+    "n": "Geonjisan Walker",
+    "d": "A Jeonju local walking through campus to the Geonjisan trails."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "신정문으로 들어서기",
+     "say": "기와 처마 아래를 지나며 오늘 걸을 길을 그려 본다.",
+     "en": {
+      "t": "Enter through the new main gate",
+      "say": "Passing under the tiled eaves, you picture today's route."
+     }
+    },
+    {
+     "b": "전북대학교박물관",
+     "t": "박물관 들러 보기(E)",
+     "say": "전북 땅에서 나온 유물들이 조용히 기다리고 있다.",
+     "en": {
+      "t": "Stop by the Museum (E)",
+      "say": "Artifacts dug from Jeonbuk soil wait quietly."
+     }
+    },
+    {
+     "spot": "leopard",
+     "t": "표범상과 인사",
+     "say": "표범은 오늘도 같은 자세로 캠퍼스를 지킨다.",
+     "en": {
+      "t": "Say hello to the leopard",
+      "say": "The leopard guards the campus in the same pose as always."
+     }
+    },
+    {
+     "spot": "peak",
+     "t": "건지산 숲길로",
+     "say": "숲에 들어서자 도시 소리가 한 겹 멀어진다.",
+     "en": {
+      "t": "Into the Geonjisan trails",
+      "say": "Once in the woods, the city noise fades a layer."
+     }
+    }
+   ]
+  }
+ ]
+}
