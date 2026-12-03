@@ -90,5 +90,148 @@
    "t": "생활관에서 건지산까지 걸어서 금방이라 아침 산책하기 좋아요.",
    "en": "Geonjisan is a short walk from the dorms, perfect for a morning stroll."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "🎒",
+   "t": "개강 주간",
+   "en": "First week of term",
+   "hint": "대학본부 앞에서 수강 정정 줄 서 보기",
+   "hintEn": "Join the course change line at the University Headquarters",
+   "rx": "^대학본부$",
+   "xp": 40,
+   "say": "개강 날 신정문 기와지붕 아래로 들어오면 새 학기 실감이 나요.",
+   "sayEn": "Walking under the tiled roof of the new gate on day one, the semester feels real."
+  },
+  {
+   "id": "bloom",
+   "months": [
+    4
+   ],
+   "icon": "🌸",
+   "t": "건지산 봄",
+   "en": "Spring on Geonjisan",
+   "hint": "중앙도서관 창가에서 연두색 숲 내다보기",
+   "hintEn": "Look out at the fresh green forest from a Central Library window",
+   "rx": "^중앙도서관$",
+   "xp": 50,
+   "say": "4월 건지산은 일주일마다 색이 달라져요.",
+   "sayEn": "In April, Geonjisan changes color every week."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "강의실 맨 앞줄에서 마지막 질문하기",
+   "hintEn": "Ask one last question from the front row of a lecture room",
+   "kind": "lecture",
+   "xp": 60,
+   "say": "시험 기간엔 숲길 산책도 단어 외우면서 해요.",
+   "sayEn": "During exams, even my forest walks come with vocab flashcards."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "건지대동제",
+   "en": "Geonji Daedongje",
+   "hint": "잔디밭 무대 구경하고 야외음악당까지 가 보기",
+   "hintEn": "Catch the lawn stage, then head to the outdoor music hall",
+   "rx": "야외음악당",
+   "xp": 70,
+   "say": "건지대동제 땐 잔디 한 평이 콘서트 명당이에요.",
+   "sayEn": "During Geonji Daedongje, every patch of lawn is a front-row seat."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "도서관에서 마지막 장까지 넘기기",
+   "hintEn": "Turn to the very last page at the library",
+   "kind": "library",
+   "xp": 70,
+   "say": "기말 끝나면 한옥마을 가서 아무 생각 안 하려고요.",
+   "sayEn": "Once finals are over I'm going to Hanok Village to think about nothing."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "🌺",
+   "t": "배롱나무 여름",
+   "en": "Crape myrtle summer",
+   "hint": "배롱나무연못 꽃 보고 후생관에서 시원한 거 마시기",
+   "hintEn": "See the crape myrtles by the pond, then cool off at Husaenggwan",
+   "rx": "후생관",
+   "xp": 40,
+   "say": "여름 배롱나무꽃은 석 달 넘게 가서 방학 내내 볼 수 있어요.",
+   "sayEn": "Crape myrtle blooms last over three months, so they stay all break."
+  },
+  {
+   "id": "leaves",
+   "months": [
+    10,
+    11
+   ],
+   "icon": "🍂",
+   "t": "캠퍼스 수목원 가을",
+   "en": "Autumn in the campus arboretum",
+   "hint": "단풍 든 숲길 지나 인문대학까지 걷기",
+   "hintEn": "Walk the red forest path to the College of Humanities",
+   "rx": "인문대학 [12]호관",
+   "xp": 50,
+   "say": "가을 수목원엔 낙엽 밟으러 오는 동네 분들이 많아요.",
+   "sayEn": "In autumn, neighbors come to the arboretum just to walk on the leaves."
+  },
+  {
+   "id": "heritage",
+   "months": [
+    12
+   ],
+   "icon": "🏛️",
+   "t": "옛 건물 문화재의 달",
+   "en": "Heritage buildings month",
+   "hint": "박물관에서 구 본관 옛 사진 찾아보기",
+   "hintEn": "Find old photos of the former Main Building at the museum",
+   "rx": "전북대학교박물관",
+   "xp": 60,
+   "say": "12월 9일이 옛 건물 세 채가 문화재 된 날이래요. 셋이 동기라니 귀엽죠.",
+   "sayEn": "December 9 is when three old buildings became heritage sites together. Classmates, basically."
+  },
+  {
+   "id": "winter",
+   "months": [
+    1,
+    2
+   ],
+   "icon": "🎓",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "학교 식당에서 따끈한 밥 먹고 졸업 사진 구경하기",
+   "hintEn": "Eat something warm at the cafeteria and watch the graduation photos",
+   "kind": "food",
+   "xp": 50,
+   "say": "졸업 사진은 신정문 앞이 제일 인기예요. 줄을 서야 해요.",
+   "sayEn": "The new hanok gate is the top graduation photo spot. Expect a queue."
+  }
  ]
 }
