@@ -223,3 +223,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ["museum", "박물관", "University Museum", "전북대학교박물관", null, 3.5],
   ["hq", "대학본부", "University Headquarters", "대학본부", null, 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["전주식 비빔밥", "Jeonju-style bibimbap", "🥗", 1.15, 170], ["콩나물국밥", "Bean sprout rice soup", "🍲", 1.13, 180]];
