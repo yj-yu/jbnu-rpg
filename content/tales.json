@@ -1,5 +1,5 @@
 {
- "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」. 2026-12-05 식물 스케치 창작 퀘스트 참고: 전북대 자연사박물관 연혁(2021년 캠퍼스 식물 세밀화 전시) https://nhm.jbnu.ac.kr/nhm/12009/subview.do 및 건지산 생태교실 공개 목록 https://nhm.jbnu.ac.kr/nhm/index.do. NPC, 관찰 과제, 기념 카드는 허구.",
  "trails": [
   {
    "id": "leopard",
@@ -126,6 +126,80 @@
     "en": {"q": "What new name did the Geonjisan academic forest get in 2015?", "o": ["Campus Arboretum", "Leopard Forest", "Geonji Park"]}
    },
    "en": {"n": "The Geonjisan Trail", "intro": "An 11.4 km trail links the Geonjisan hill behind campus with Osongje reservoir and Deokjin Park. Walking it all is a lot, so pick a few spots on the campus side and breathe in the forest."}
+  },
+  {
+   "id": "botanical_sketch",
+   "icon": "🌿",
+   "n": "건지산 식물의 초상",
+   "intro": "자연사박물관의 실제 식물세밀화 전시에서 영감을 받은 창작 이야기 길. 가상의 학생 전시를 위해 캠퍼스를 돌며 관찰, 스케치, 설명 카드를 완성하자. 식물을 꺾거나 채집할 필요는 없다.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^자연사 ?박물관$"
+     },
+     "n": "자연사박물관",
+     "t": "박물관은 2021년 캠퍼스 식물을 세밀화로 소개하는 전시를 열었다. 게임 속 스케치 동아리는 잎의 윤곽부터 기록하기로 한다. 첫 장은 빈 종이지만 이미 제목은 정해졌다.",
+     "en": {
+      "n": "Natural History Museum",
+      "t": "In 2021 the museum held an exhibition of detailed drawings of campus plants. The fictional sketch club starts by recording leaf outlines. The first page is blank, but at least it has a title."
+     }
+    },
+    {
+     "at": {
+      "near": "^농업생명과학대학 본관$"
+     },
+     "n": "농업생명과학대학 본관",
+     "t": "가상의 관찰 실습이다. 잎 가장자리와 잎맥을 따로 그려 보자. 비슷해 보이는 잎도 자세히 보면 다른 무늬가 있다. 사진이나 그림으로만 기록하고 식물은 그대로 둔다.",
+     "en": {
+      "n": "College of Agriculture and Life Sciences",
+      "t": "In this fictional observation exercise, sketch leaf edges and veins separately. Similar leaves can have different patterns. Record them with drawings or photos and leave the plants untouched."
+     }
+    },
+    {
+     "at": {
+      "near": "^예술대학 본관$"
+     },
+     "n": "예술대학 본관",
+     "t": "가상의 전시 준비팀이 관찰 그림에 크기와 색을 표시한다. 확신할 수 없는 종 이름은 빈칸으로 남긴다. 빈칸도 좋은 관찰 기록이다. 그림 옆에 짧은 설명을 붙인다.",
+     "en": {
+      "n": "College of Arts",
+      "t": "The fictional exhibition team adds size and color notes to the drawings. Leave uncertain species names blank. A blank is useful evidence too. Add a short caption beside each sketch."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "완성된 가상 전시 카드를 한 권의 작은 도감으로 묶는다. 자연사박물관은 2021년 건지산 생태 교육 자료도 공개했다. 다음 산책에서는 늘 지나치던 나무를 한 번 더 바라보자.",
+     "en": {
+      "n": "Central Library",
+      "t": "Bind the fictional exhibition cards into a small field guide. The Natural History Museum also published Geonjisan ecology lessons in 2021. On your next walk, take another look at a tree you usually pass."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "전북대 자연사박물관의 2021년 전시는 캠퍼스 식물을 무엇으로 소개했을까?",
+    "o": [
+     "세밀화",
+     "모형 자동차",
+     "별자리 지도"
+    ],
+    "a": 0,
+    "en": {
+     "q": "How did the museum's 2021 exhibition present campus plants?",
+     "o": [
+      "Detailed botanical drawings",
+      "Model cars",
+      "Star charts"
+     ]
+    }
+   },
+   "en": {
+    "n": "Portraits of Geonjisan Plants",
+    "intro": "A fictional trail inspired by the museum's real botanical art exhibition. Walk the campus to complete observation sketches and captions for a student exhibition. No picking or collecting plants is needed."
+   }
   }
  ],
  "finds": [
@@ -139,7 +213,22 @@
   {"id": "lotus", "icon": "🪷", "n": "연꽃", "d": "덕진공원 호수에서 여름마다 피는 연꽃.", "h": "여름마다 연꽃이 덮는 이웃 호수", "at": {"area": "^덕진호수$"}, "en": {"n": "Lotus flower", "d": "A lotus from the Deokjin Park lake, blooming every summer.", "h": "The neighboring lake that lotuses cover every summer"}},
   {"id": "azalea", "icon": "🌸", "n": "진달래 꽃잎", "d": "들꽃뜰에 봄이 왔다는 신호.", "h": "정문 옆 가장 먼저 봄이 오는 뜰", "at": {"near": "^삼성문화회관$"}, "en": {"n": "Azalea petal", "d": "The sign that spring has reached the wildflower garden.", "h": "The garden by the gate where spring arrives first"}},
   {"id": "fossil", "icon": "🦴", "n": "작은 화석", "d": "자연사박물관 앞에서 주운 화석 모형. 진짜는 박물관 안에 있다.", "h": "표본과 뼈가 모인 박물관 앞", "at": {"near": "^자연사 ?박물관$"}, "en": {"n": "Little fossil", "d": "A replica fossil found outside the Natural History Museum. The real ones are inside.", "h": "Outside the museum full of specimens and bones"}},
-  {"id": "festival", "icon": "🎪", "n": "건지대동제 팔찌", "d": "봄 축제 건지대동제 팔찌. 강의실 앞 잔디밭이 그대로 무대가 된다.", "h": "봄 축제 무대가 되는 큰 운동장", "at": {"spot": "field", "area": "^운동장$"}, "en": {"n": "Geonji Daedongje band", "d": "A wristband from the spring festival, when the lawns outside the lecture halls become stages.", "h": "The big field that becomes a spring festival stage"}}
+  {"id": "festival", "icon": "🎪", "n": "건지대동제 팔찌", "d": "봄 축제 건지대동제 팔찌. 강의실 앞 잔디밭이 그대로 무대가 된다.", "h": "봄 축제 무대가 되는 큰 운동장", "at": {"spot": "field", "area": "^운동장$"}, "en": {"n": "Geonji Daedongje band", "d": "A wristband from the spring festival, when the lawns outside the lecture halls become stages.", "h": "The big field that becomes a spring festival stage"}},
+  {
+   "id": "botanical_card",
+   "icon": "📝",
+   "n": "식물 관찰 카드",
+   "d": "게임 속 스케치 동아리가 만든 가상의 기념 카드. 잎맥 그림과 관찰 날짜를 담았다.",
+   "h": "캠퍼스 식물 세밀화 전시를 열었던 박물관 바깥",
+   "at": {
+    "near": "^자연사 ?박물관$"
+   },
+   "en": {
+    "n": "Botanical observation card",
+    "d": "A fictional souvenir from the in-game sketch club, with a leaf-vein drawing and an observation date.",
+    "h": "Outside the museum that exhibited drawings of campus plants"
+   }
+  }
  ],
  "folks": [
   {
@@ -308,6 +397,41 @@
      "Spring means Geonji Daedongje! The lawn in front of the lecture halls becomes the stage.",
      "Yesterday you sat there for class, today you watch a show. That's the fun of it.",
      "I dropped a wristband somewhere around here. If you find it, wear it and enjoy."
+    ]
+   }
+  },
+  {
+   "id": "botanical_sketcher",
+   "icon": "✏️",
+   "n": "식물 스케치 학생",
+   "role": "가상의 전시를 준비하는 학생",
+   "at": {
+    "near": "^자연사 ?박물관$"
+   },
+   "trail": "botanical_sketch",
+   "find": "botanical_card",
+   "lines": [
+    "2021년에 이 박물관에서 캠퍼스 식물을 세밀화로 보여 준 전시가 있었대요.",
+    "오늘은 게임 속 작은 전시를 만들어 봐요. 꽃을 꺾는 대신 잎을 자세히 관찰하고 그림으로 남기면 돼요.",
+    "제 그림은 아직 나무인지 브로콜리인지 모르겠지만, 관찰 기록은 정직하게 썼어요.",
+    "박물관 앞 관찰 카드도 찾아 보세요. 그다음 농대, 예술대, 도서관 순서로 가요."
+   ],
+   "after": [
+    "도감 완성이네요! 다음에는 이름보다 모양부터 살펴봐요.",
+    "빈칸이 있어도 괜찮아요. 모른다는 표시도 좋은 기록이니까요."
+   ],
+   "en": {
+    "n": "Botanical sketch student",
+    "role": "A fictional student preparing an exhibition",
+    "lines": [
+     "The museum held an exhibition of detailed campus plant drawings in 2021.",
+     "Today we're making a little in-game exhibition. Observe leaves and draw them instead of picking flowers.",
+     "My drawing might be a tree or broccoli, but at least the observation notes are honest.",
+     "Find the observation card outside the museum, then visit agriculture, arts and the library."
+    ],
+    "after": [
+     "The guide is finished! Next time look at shapes before names.",
+     "Blank spaces are fine. Recording uncertainty is good observation too."
     ]
    }
   }
