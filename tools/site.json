@@ -43,7 +43,11 @@
    "연구|실험|센터|온실|institute|lab"
   ]
  ],
- "overrides": {},
+ "overrides": {
+  "1228643053": {
+   "lm": 1
+  }
+ },
  "overrides_osm": {
   "115951755": {
    "n": "부설농업기계ICT융합연구소",
