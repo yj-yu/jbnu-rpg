@@ -52,6 +52,22 @@
   {
    "t": "캠퍼스 수목원은 학생만 쓰는 데가 아니래요. 그래서 더 좋아요.",
    "en": "The Campus Arboretum isn't just for students. That's what I like about it."
+  },
+  {
+   "t": "7월 덕진공원 연꽃 보러 가요. 학교에서 걸어가도 금방이에요.",
+   "en": "Let's see the lotus at Deokjin Park in July. It's a quick walk from campus."
+  },
+  {
+   "t": "봄에 전주국제영화제 하면 시내가 영화관이 돼요. 공강엔 한 편씩 봐요.",
+   "en": "When the Jeonju film festival comes in spring, downtown turns into a cinema. I catch a film between classes."
+  },
+  {
+   "t": "서울 가는 고속버스 표는 금요일 오후에 금방 사라져요.",
+   "en": "Express bus tickets to Seoul vanish fast on Friday afternoons."
+  },
+  {
+   "t": "전주는 콩나물국밥이 아침이에요. 시험 날엔 특히 든든해야 하니까요.",
+   "en": "In Jeonju, breakfast is bean sprout soup with rice. On exam days you need it most."
   }
  ],
  "near": [
@@ -89,6 +105,61 @@
    "rx": "참빛관|새빛관|한빛관|대동관|평화관|진수당",
    "t": "생활관에서 건지산까지 걸어서 금방이라 아침 산책하기 좋아요.",
    "en": "Geonjisan is a short walk from the dorms, perfect for a morning stroll."
+  },
+  {
+   "rx": "인문사회관",
+   "t": "인문사회관 계단에 앉아 있으면 발표 연습하는 소리가 여기저기서 들려요.",
+   "en": "Sit on the steps of the Humanities and Social Sciences Building and you hear presentation rehearsals all around."
+  },
+  {
+   "rx": "성원법학도서관",
+   "t": "법학도서관은 조용해서 숨 쉬는 소리까지 신경 쓰여요.",
+   "en": "The law library is so quiet I start worrying about how loud I breathe."
+  },
+  {
+   "rx": "국제컨벤션센터",
+   "t": "컨벤션센터에 학회 오면 정장 입은 사람들이 갑자기 많아져요.",
+   "en": "When a conference comes to the Convention Center, suits suddenly appear everywhere."
+  },
+  {
+   "rx": "^공과대학 [0-9]호관$",
+   "t": "공대 건물은 호관 번호만 외우면 길 잃을 일이 없어요. 외우는 게 문제지만요.",
+   "en": "Memorize the numbers and you never get lost among the engineering buildings. Memorizing is the hard part."
+  },
+  {
+   "rx": "농업생명과학대학",
+   "t": "농생대 온실 앞을 지나면 흙냄새가 나서 잠이 깨요.",
+   "en": "Walking past the agriculture greenhouse, the smell of soil wakes me up."
+  },
+  {
+   "rx": "예술대학",
+   "t": "예술대학 쪽은 밤늦게까지 불이 켜져 있어요. 작품은 마감을 안 기다려 주거든요.",
+   "en": "The art college lights stay on late. Artwork doesn't wait for deadlines."
+  },
+  {
+   "rx": "^체육관$",
+   "t": "체육관에서 공 튀는 소리가 나면 오늘도 누군가 동아리 연습 중이에요.",
+   "en": "If you hear a ball bouncing in the gym, some club is practicing again."
+  },
+  {
+   "rx": "건지광장|문회루",
+   "t": "건지광장 분수 바닥에서 세계지도 찾기 해 보셨어요? 우리나라 찾는 데 한참 걸렸어요.",
+   "en": "Ever looked for the world map on the Geonji Plaza fountain floor? Took me ages to find Korea."
+  },
+  {
+   "rx": "표범상",
+   "t": "표범상 앞은 졸업 사진 명당이에요. 올라타지는 마세요.",
+   "en": "The leopard statue is the top spot for graduation photos. Just don't climb on it."
+  },
+  {
+   "rx": "혜민관|참빛관",
+   "t": "생활관 들어온 첫날 밤엔 룸메랑 어색해서 건지산 얘기만 했어요.",
+   "en": "My first night in the dorm, my roommate and I were so awkward we only talked about Geonjisan."
+  },
+  {
+   "rx": "사범대학 본관",
+   "t": "사범대 쪽 강의실에선 모의 수업하는 목소리가 복도까지 들려요.",
+   "en": "In the education college, mock-teaching voices carry all the way down the hall."
   }
  ],
  "seasons": [
