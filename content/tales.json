@@ -279,5 +279,20 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "거리공연 동아리 버스커즈 팩토리",
+   "d": "캠퍼스 곳곳이 무대다. 기타 하나 메고 나가면 지나가던 사람들이 발을 멈춘다.",
+   "en": {
+    "n": "Busking club Buskers Factory",
+    "d": "Anywhere on campus can be a stage. Step out with a guitar and people stop to listen."
+   }
+  },
+  null,
+  null,
+  null,
+  null,
+  null
  ]
 }
