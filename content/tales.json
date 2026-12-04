@@ -140,5 +140,144 @@
   {"id": "azalea", "icon": "🌸", "n": "진달래 꽃잎", "d": "들꽃뜰에 봄이 왔다는 신호.", "at": {"near": "^삼성문화회관$"}, "en": {"n": "Azalea petal", "d": "The sign that spring has reached the wildflower garden."}},
   {"id": "fossil", "icon": "🦴", "n": "작은 화석", "d": "자연사박물관 앞에서 주운 화석 모형. 진짜는 박물관 안에 있다.", "at": {"near": "^자연사 ?박물관$"}, "en": {"n": "Little fossil", "d": "A replica fossil found outside the Natural History Museum. The real ones are inside."}},
   {"id": "festival", "icon": "🎪", "n": "건지대동제 팔찌", "d": "봄 축제 건지대동제 팔찌. 강의실 앞 잔디밭이 그대로 무대가 된다.", "at": {"spot": "field", "area": "^운동장$"}, "en": {"n": "Geonji Daedongje band", "d": "A wristband from the spring festival, when the lawns outside the lecture halls become stages."}}
+ ],
+ "folks": [
+  {
+   "id": "leopard_senior",
+   "icon": "🐆",
+   "n": "표범상 약속 선배",
+   "role": "늘 표범상 앞에서 친구를 기다리는 3학년",
+   "at": {
+    "spot": "leopard",
+    "poi": "^표범상$"
+   },
+   "trail": "leopard",
+   "find": "spots",
+   "lines": [
+    "표범상 앞에서 보자, 하면 다 여기로 와. 우리 학교 공식 약속 장소야.",
+    "1982년에 구성원 설문까지 해서 세운 표범이래.",
+    "새벽에 등에 올라타면 연인이 생긴다는 소문? 학교 신문도 다치니까 올라가지 말랬어. 쓰다듬기만 해.",
+    "둘레에 발자국 도장 하나 있으니까 찾아 봐. 그다음엔 진슐리로 밥 먹으러 가고."
+   ],
+   "en": {
+    "n": "Leopard statue meet-up senior",
+    "role": "A junior always waiting for friends at the leopard statue",
+    "lines": [
+     "Say 'meet at the leopard' and everyone shows up here. It's our official meeting spot.",
+     "They put up this leopard in 1982 after surveying the whole school.",
+     "The rumor that riding it at dawn gets you a partner? Even the school paper said don't climb it, you'll get hurt. Just pet it.",
+     "There's a paw print stamp around here, go find it. Then go eat at Jinsully."
+    ]
+   }
+  },
+  {
+   "id": "jinsu_fresh",
+   "icon": "🍛",
+   "n": "진슐리 단골 새내기",
+   "role": "진수원 자율 배식에 매일 감탄하는 1학년",
+   "at": {
+    "near": "^진수당$"
+   },
+   "trail": "leopard",
+   "find": "tray",
+   "lines": [
+    "진수당 3층 진수원 와 보셨어요? 백반을 알아서 덜어 먹는 데예요.",
+    "맛도 양도 좋아서 다들 진슐리라고 불러요. 처음엔 무슨 뜻인지 몰랐어요.",
+    "욕심내서 담다 보면 식판이 넘쳐요. 저 오늘도 넘쳤어요."
+   ],
+   "en": {
+    "n": "Jinsully regular",
+    "role": "A freshman amazed every day by the self-serve meals at Jinsuwon",
+    "lines": [
+     "Have you been to Jinsuwon on the 3rd floor of Jinsudang Hall? You serve your own set meal.",
+     "It's tasty and filling, so everyone calls it Jinsully. I didn't get it at first.",
+     "Get greedy and the tray overflows. Mine did again today."
+    ]
+   }
+  },
+  {
+   "id": "hanok_sketcher",
+   "icon": "🏯",
+   "n": "한옥 정문 스케치 동아리",
+   "role": "기와 정문을 그리러 오는 건축 동아리 회원",
+   "at": {
+    "spot": "gate",
+    "c": [
+     -315.1,
+     579.4
+    ]
+   },
+   "trail": "hanok",
+   "find": "giwa",
+   "lines": [
+    "해 질 녘 기와 선 좀 봐요. 지금이 제일 예쁜 시간이에요.",
+    "이 정문은 전주 풍남문하고 전주향교 만화루를 새롭게 풀어서 설계했대요.",
+    "인문사회관도 기와지붕이라 같이 그리면 한 장에 고택 마을이 나와요.",
+    "기와를 닮은 작은 조각 하나가 근처에 있었어요. 기념으로 챙겨요."
+   ],
+   "en": {
+    "n": "Hanok gate sketch club member",
+    "role": "An architecture club member who comes to draw the tiled gate",
+    "lines": [
+     "Look at the roof line at sunset. This is its best hour.",
+     "This gate reworks Jeonju's Pungnammun and the Manhwaru of Jeonju Hyanggyo in a new way.",
+     "The Humanities and Social Sciences Hall has a tiled roof too. Draw them together and you get a whole hanok village.",
+     "There was a little piece like a roof tile nearby. Keep it as a souvenir."
+    ]
+   }
+  },
+  {
+   "id": "geonji_walker",
+   "icon": "🌲",
+   "n": "건지산 편백숲 산책 주민",
+   "role": "저녁마다 학술림을 걷는 덕진동 주민",
+   "at": {
+    "spot": "peak",
+    "area": "^건지산$"
+   },
+   "trail": "geonji",
+   "find": "cypress",
+   "lines": [
+    "어이구, 학생이 여기까지 올라왔네. 숨 좀 돌려요.",
+    "이 산이 1964년에 학교 학술림이 됐어요. 지금은 캠퍼스 수목원이라고들 하지.",
+    "편백숲 들어가면 한여름에도 도심보다 몇 도는 시원해. 나는 그 맛에 매일 와요.",
+    "편백 잎 하나 코에 대 봐요. 둘레길 끝 덕진공원 연꽃도 여름에 꼭 보고."
+   ],
+   "en": {
+    "n": "Geonjisan cypress forest walker",
+    "role": "A Deokjin-dong resident who walks the research forest every evening",
+    "lines": [
+     "My, a student made it all the way up. Catch your breath.",
+     "This hill became the university research forest in 1964. Now folks call it the campus arboretum.",
+     "Step into the cypress grove and it's several degrees cooler than downtown, even midsummer. That's why I come every day.",
+     "Hold a cypress leaf to your nose. And see the lotuses at Deokjin Park at the end of the trail in summer."
+    ]
+   }
+  },
+  {
+   "id": "geonji_festa",
+   "icon": "🎉",
+   "n": "건지대동제 잔디 무대 스태프",
+   "role": "봄 축제 무대를 꾸미는 총학생회 스태프",
+   "at": {
+    "spot": "field",
+    "area": "^운동장$"
+   },
+   "find": "festival",
+   "lines": [
+    "봄엔 건지대동제예요! 강의실 앞 잔디밭이 그대로 무대가 돼요.",
+    "어제는 수업 듣던 자리에서 오늘은 공연을 봐요. 그게 이 축제 묘미예요.",
+    "입장 팔찌 하나 흘렸는데 이 근처에 있을 거예요. 찾으면 그냥 차고 놀아요."
+   ],
+   "en": {
+    "n": "Geonji Daedongje stage crew",
+    "role": "A student council crew member decorating the spring festival stage",
+    "lines": [
+     "Spring means Geonji Daedongje! The lawn in front of the lecture halls becomes the stage.",
+     "Yesterday you sat there for class, today you watch a show. That's the fun of it.",
+     "I dropped a wristband somewhere around here. If you find it, wear it and enjoy."
+    ]
+   }
+  }
  ]
 }
