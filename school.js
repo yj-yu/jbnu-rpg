@@ -225,5 +225,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["전주식 비빔밥", "Jeonju-style bibimbap", "🥗", 1.15, 170], ["콩나물국밥", "Bean sprout rice soup", "🍲", 1.13, 180]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 지역 신문과 대학 기사에 한옥형 인문사회관, 심천학당, 신정문과 IT 신축 중앙도서관. 한옥은 밝은 벽 stone으로 대신하고 나머지는 섞기(자료 적음)
-window.SCHOOL.facades = { mix: {brick:.45, ribbon:.4, stone:.1, glass:.05}, names: [["인문사회관","stone"], ["심천학당","stone"], ["신정문","stone"], ["^중앙도서관$","glass"], ["대학본부","stone"], ["산학융합 PLAZA","glass"], ["뉴실크로드센터","glass"]], tint: {stone:"#eee8dc"} };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 지역 신문과 대학 기사에 한옥형 인문사회관, 심천학당, 신정문과 IT 신축 중앙도서관. 한옥은 밝은 벽 stone으로 대신하고 나머지는 섞기(자료 적음) 로드뷰(2026-12-04): 공과대학 1호관은 연분홍 칠 콘크리트 3층, 기둥 사이 아치창, 화강석 밑단.
+window.SCHOOL.facades = { mix: {ribbon:.55, brick:.25, stone:.15, glass:.05}, names: [["인문사회관","stone"], ["심천학당","stone"], ["신정문","stone"], ["^중앙도서관$","glass"], ["대학본부","stone"], ["산학융합 PLAZA","glass"], ["뉴실크로드센터","glass"]], tint: {ribbon:"#eee0da"} };
