@@ -233,5 +233,70 @@
    "say": "졸업 사진은 신정문 앞이 제일 인기예요. 줄을 서야 해요.",
    "sayEn": "The new hanok gate is the top graduation photo spot. Expect a queue."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "표범상 앞 약속이 오늘은 한 번에 만난다.",
+    "en": "Your meetup at the leopard statue goes off without a hitch today."
+   },
+   {
+    "t": "진슐리에서 덜어 온 반찬이 딱 알맞아 남김없이 끝난다.",
+    "en": "You serve yourself just right at Jinsully and finish every bite."
+   },
+   {
+    "t": "신정문 기와 선에 노을이 걸리는 순간을 보게 된다.",
+    "en": "You'll catch the moment the sunset rests on the tiled roof of the new gate."
+   },
+   {
+    "t": "건지산 편백숲 바람이 머리를 맑게 해 준다.",
+    "en": "The cypress wind on Geonjisan clears your head."
+   },
+   {
+    "t": "새벽 세 시에 도서관 갈 일이 없는 평화로운 날.",
+    "en": "A peaceful day with no reason to be in the library at 3 a.m."
+   },
+   {
+    "t": "후생관 키오스크 줄이 내 차례에 딱 비어 있다.",
+    "en": "The kiosk line at Husaenggwan is empty right when you get there."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐆",
+    "n": "표범 발자국 도장",
+    "en": {
+     "n": "Leopard paw stamp"
+    }
+   },
+   {
+    "i": "🏯",
+    "n": "기와 모양 책갈피",
+    "en": {
+     "n": "Roof tile bookmark"
+    }
+   },
+   {
+    "i": "🌿",
+    "n": "편백 향 주머니",
+    "en": {
+     "n": "Cypress sachet"
+    }
+   },
+   {
+    "i": "🪷",
+    "n": "덕진공원 연꽃 엽서",
+    "en": {
+     "n": "Deokjin Park lotus postcard"
+    }
+   },
+   {
+    "i": "🍚",
+    "n": "전주 비빔밥 쿠폰",
+    "en": {
+     "n": "Jeonju bibimbap coupon"
+    }
+   }
+  ]
+ }
 }

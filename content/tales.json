@@ -129,17 +129,17 @@
   }
  ],
  "finds": [
-  {"id": "spots", "icon": "🐾", "n": "표범 발자국", "d": "표범상 둘레에서 찾은 발자국 도장. 올라타지 말고 이걸로 만족하자.", "at": {"spot": "leopard", "poi": "^표범상$"}, "en": {"n": "Leopard paw print", "d": "A paw print stamp found around the leopard statue. Settle for this instead of climbing on."}},
-  {"id": "worldmap", "icon": "🗺️", "n": "분수 속 세계지도", "d": "건지광장 분수 바닥에 그려진 세계지도의 작은 사본.", "at": {"poi": "^건지광장$"}, "en": {"n": "Fountain world map", "d": "A small copy of the world map on the floor of the Geonji Plaza fountain."}},
-  {"id": "tray", "icon": "🍱", "n": "진슐리 식판", "d": "자율 배식이라 욕심내다 넘치기 쉬운 진수원 식판.", "at": {"near": "^진수당$"}, "en": {"n": "Jinsully tray", "d": "A Jinsuwon tray, easy to overfill since you serve yourself."}},
-  {"id": "kiosk", "icon": "🎫", "n": "후생관 식권", "d": "키오스크에서 막 뽑은 따끈한 식권.", "at": {"near": "^후생관$"}, "en": {"n": "Husaenggwan ticket", "d": "A meal ticket fresh from the kiosk."}},
-  {"id": "giwa", "icon": "🧱", "n": "기와 조각", "d": "한옥 정문 기와를 닮은 작은 조각. 해 질 녘에 보면 더 예쁘다.", "at": {"spot": "gate", "c": [-315.1, 579.4]}, "en": {"n": "Roof tile chip", "d": "A small piece like the hanok gate's roof tiles. Prettier at sunset."}},
-  {"id": "nightpass", "icon": "🌙", "n": "24시간 도서관 출입증", "d": "새벽 세 시에도 문이 열려 있는 도서관 출입증. 쓸 일이 없기를.", "at": {"near": "^중앙도서관$"}, "en": {"n": "24 hour library pass", "d": "A pass for a library that's open even at 3 a.m. Hopefully you won't need it."}},
-  {"id": "cypress", "icon": "🌿", "n": "편백 잎", "d": "건지산 편백숲 잎. 코에 대면 숲 냄새가 난다.", "at": {"spot": "peak", "area": "^건지산$"}, "en": {"n": "Cypress sprig", "d": "A sprig from the Geonjisan cypress grove. Hold it to your nose and smell the forest."}},
-  {"id": "lotus", "icon": "🪷", "n": "연꽃", "d": "덕진공원 호수에서 여름마다 피는 연꽃.", "at": {"area": "^덕진호수$"}, "en": {"n": "Lotus flower", "d": "A lotus from the Deokjin Park lake, blooming every summer."}},
-  {"id": "azalea", "icon": "🌸", "n": "진달래 꽃잎", "d": "들꽃뜰에 봄이 왔다는 신호.", "at": {"near": "^삼성문화회관$"}, "en": {"n": "Azalea petal", "d": "The sign that spring has reached the wildflower garden."}},
-  {"id": "fossil", "icon": "🦴", "n": "작은 화석", "d": "자연사박물관 앞에서 주운 화석 모형. 진짜는 박물관 안에 있다.", "at": {"near": "^자연사 ?박물관$"}, "en": {"n": "Little fossil", "d": "A replica fossil found outside the Natural History Museum. The real ones are inside."}},
-  {"id": "festival", "icon": "🎪", "n": "건지대동제 팔찌", "d": "봄 축제 건지대동제 팔찌. 강의실 앞 잔디밭이 그대로 무대가 된다.", "at": {"spot": "field", "area": "^운동장$"}, "en": {"n": "Geonji Daedongje band", "d": "A wristband from the spring festival, when the lawns outside the lecture halls become stages."}}
+  {"id": "spots", "icon": "🐾", "n": "표범 발자국", "d": "표범상 둘레에서 찾은 발자국 도장. 올라타지 말고 이걸로 만족하자.", "h": "새벽에 올라타면 연인이 생긴다는 동상 곁", "at": {"spot": "leopard", "poi": "^표범상$"}, "en": {"n": "Leopard paw print", "d": "A paw print stamp found around the leopard statue. Settle for this instead of climbing on.", "h": "By the statue said to bring love if you ride it at dawn"}},
+  {"id": "worldmap", "icon": "🗺️", "n": "분수 속 세계지도", "d": "건지광장 분수 바닥에 그려진 세계지도의 작은 사본.", "h": "누각이 가운데 선 분수 광장 바닥", "at": {"poi": "^건지광장$"}, "en": {"n": "Fountain world map", "d": "A small copy of the world map on the floor of the Geonji Plaza fountain.", "h": "On the floor of the fountain plaza with a pavilion"}},
+  {"id": "tray", "icon": "🍱", "n": "진슐리 식판", "d": "자율 배식이라 욕심내다 넘치기 쉬운 진수원 식판.", "h": "알아서 덜어 먹는 3층 식당이 있는 건물", "at": {"near": "^진수당$"}, "en": {"n": "Jinsully tray", "d": "A Jinsuwon tray, easy to overfill since you serve yourself.", "h": "The building with a self-serve cafeteria on the third floor"}},
+  {"id": "kiosk", "icon": "🎫", "n": "후생관 식권", "d": "키오스크에서 막 뽑은 따끈한 식권.", "h": "500명이 한꺼번에 밥 먹는 식당 앞", "at": {"near": "^후생관$"}, "en": {"n": "Husaenggwan ticket", "d": "A meal ticket fresh from the kiosk.", "h": "Outside the cafeteria that seats five hundred"}},
+  {"id": "giwa", "icon": "🧱", "n": "기와 조각", "d": "한옥 정문 기와를 닮은 작은 조각. 해 질 녘에 보면 더 예쁘다.", "h": "풍남문을 닮게 지은 한옥 정문", "at": {"spot": "gate", "c": [-315.1, 579.4]}, "en": {"n": "Roof tile chip", "d": "A small piece like the hanok gate's roof tiles. Prettier at sunset.", "h": "The hanok gate modeled on Pungnammun"}},
+  {"id": "nightpass", "icon": "🌙", "n": "24시간 도서관 출입증", "d": "새벽 세 시에도 문이 열려 있는 도서관 출입증. 쓸 일이 없기를.", "h": "일 년 내내 밤새 불 켜진 책의 집", "at": {"near": "^중앙도서관$"}, "en": {"n": "24 hour library pass", "d": "A pass for a library that's open even at 3 a.m. Hopefully you won't need it.", "h": "The house of books that's lit all night, all year"}},
+  {"id": "cypress", "icon": "🌿", "n": "편백 잎", "d": "건지산 편백숲 잎. 코에 대면 숲 냄새가 난다.", "h": "편백 냄새가 나는 학교 뒷산", "at": {"spot": "peak", "area": "^건지산$"}, "en": {"n": "Cypress sprig", "d": "A sprig from the Geonjisan cypress grove. Hold it to your nose and smell the forest.", "h": "The hill behind campus that smells of cypress"}},
+  {"id": "lotus", "icon": "🪷", "n": "연꽃", "d": "덕진공원 호수에서 여름마다 피는 연꽃.", "h": "여름마다 연꽃이 덮는 이웃 호수", "at": {"area": "^덕진호수$"}, "en": {"n": "Lotus flower", "d": "A lotus from the Deokjin Park lake, blooming every summer.", "h": "The neighboring lake that lotuses cover every summer"}},
+  {"id": "azalea", "icon": "🌸", "n": "진달래 꽃잎", "d": "들꽃뜰에 봄이 왔다는 신호.", "h": "정문 옆 가장 먼저 봄이 오는 뜰", "at": {"near": "^삼성문화회관$"}, "en": {"n": "Azalea petal", "d": "The sign that spring has reached the wildflower garden.", "h": "The garden by the gate where spring arrives first"}},
+  {"id": "fossil", "icon": "🦴", "n": "작은 화석", "d": "자연사박물관 앞에서 주운 화석 모형. 진짜는 박물관 안에 있다.", "h": "표본과 뼈가 모인 박물관 앞", "at": {"near": "^자연사 ?박물관$"}, "en": {"n": "Little fossil", "d": "A replica fossil found outside the Natural History Museum. The real ones are inside.", "h": "Outside the museum full of specimens and bones"}},
+  {"id": "festival", "icon": "🎪", "n": "건지대동제 팔찌", "d": "봄 축제 건지대동제 팔찌. 강의실 앞 잔디밭이 그대로 무대가 된다.", "h": "봄 축제 무대가 되는 큰 운동장", "at": {"spot": "field", "area": "^운동장$"}, "en": {"n": "Geonji Daedongje band", "d": "A wristband from the spring festival, when the lawns outside the lecture halls become stages.", "h": "The big field that becomes a spring festival stage"}}
  ],
  "folks": [
   {
@@ -159,6 +159,10 @@
     "새벽에 등에 올라타면 연인이 생긴다는 소문? 학교 신문도 다치니까 올라가지 말랬어. 쓰다듬기만 해.",
     "둘레에 발자국 도장 하나 있으니까 찾아 봐. 그다음엔 진슐리로 밥 먹으러 가고."
    ],
+   "after": [
+    "후생관까지 갔다 왔어? 표범상에서 시작해서 밥으로 끝나는 길, 그게 우리 학교 하루 요약이야.",
+    "건지광장 분수는 여름 저녁에 와서 봐. 바닥 세계지도가 물빛에 흔들려."
+   ],
    "en": {
     "n": "Leopard statue meet-up senior",
     "role": "A junior always waiting for friends at the leopard statue",
@@ -167,6 +171,10 @@
      "They put up this leopard in 1982 after surveying the whole school.",
      "The rumor that riding it at dawn gets you a partner? Even the school paper said don't climb it, you'll get hurt. Just pet it.",
      "There's a paw print stamp around here, go find it. Then go eat at Jinsully."
+    ],
+    "after": [
+     "You made it to Husaenggwan? Start at the leopard, end with lunch. That's our whole day in one walk.",
+     "See the Geonji Plaza fountain on a summer evening. The world map on the floor ripples in the water."
     ]
    }
   },
@@ -185,6 +193,10 @@
     "맛도 양도 좋아서 다들 진슐리라고 불러요. 처음엔 무슨 뜻인지 몰랐어요.",
     "욕심내서 담다 보면 식판이 넘쳐요. 저 오늘도 넘쳤어요."
    ],
+   "after": [
+    "다 돌고 왔구나! 진슐리 들렀으면 내가 왜 맨날 감탄하는지 알지?",
+    "다음엔 점심 붐비는 시간 지나서 가 봐. 덜어 먹을 여유도 있고 창밖도 보여."
+   ],
    "en": {
     "n": "Jinsully regular",
     "role": "A freshman amazed every day by the self-serve meals at Jinsuwon",
@@ -192,6 +204,10 @@
      "Have you been to Jinsuwon on the 3rd floor of Jinsudang Hall? You serve your own set meal.",
      "It's tasty and filling, so everyone calls it Jinsully. I didn't get it at first.",
      "Get greedy and the tray overflows. Mine did again today."
+    ],
+    "after": [
+     "You did the whole route! If you stopped at Jinsully, you know why I'm amazed every day.",
+     "Next time go after the lunch rush. More time to fill your tray, and you can see out the window."
     ]
    }
   },
@@ -215,6 +231,10 @@
     "인문사회관도 기와지붕이라 같이 그리면 한 장에 고택 마을이 나와요.",
     "기와를 닮은 작은 조각 하나가 근처에 있었어요. 기념으로 챙겨요."
    ],
+   "after": [
+    "자연사박물관까지 봤어요? 기와 정문에서 화석까지, 시간 여행 꽤 길게 했네요.",
+    "해 질 녘에 신정문을 다시 그려 보세요. 낮에 그린 거랑 처마 선이 달라 보여요."
+   ],
    "en": {
     "n": "Hanok gate sketch club member",
     "role": "An architecture club member who comes to draw the tiled gate",
@@ -223,6 +243,10 @@
      "This gate reworks Jeonju's Pungnammun and the Manhwaru of Jeonju Hyanggyo in a new way.",
      "The Humanities and Social Sciences Hall has a tiled roof too. Draw them together and you get a whole hanok village.",
      "There was a little piece like a roof tile nearby. Keep it as a souvenir."
+    ],
+    "after": [
+     "You made it to the Natural History Museum? From a tiled gate to fossils, that's quite a time trip.",
+     "Draw the new gate again at sunset. The eaves look different from your daytime sketch."
     ]
    }
   },
@@ -243,6 +267,10 @@
     "편백숲 들어가면 한여름에도 도심보다 몇 도는 시원해. 나는 그 맛에 매일 와요.",
     "편백 잎 하나 코에 대 봐요. 둘레길 끝 덕진공원 연꽃도 여름에 꼭 보고."
    ],
+   "after": [
+    "덕진공원까지 다녀왔어요? 거기 호수가 여름엔 연꽃으로 꽉 차요.",
+    "가을엔 학술림 편백숲이 제일 조용해요. 저녁 먹고 슬슬 걸으면 딱 좋아요."
+   ],
    "en": {
     "n": "Geonjisan cypress forest walker",
     "role": "A Deokjin-dong resident who walks the research forest every evening",
@@ -251,6 +279,10 @@
      "This hill became the university research forest in 1964. Now folks call it the campus arboretum.",
      "Step into the cypress grove and it's several degrees cooler than downtown, even midsummer. That's why I come every day.",
      "Hold a cypress leaf to your nose. And see the lotuses at Deokjin Park at the end of the trail in summer."
+    ],
+    "after": [
+     "You went all the way to Deokjin Park? In summer that lake is packed with lotus blossoms.",
+     "In autumn the cypress forest is at its quietest. Perfect for a slow walk after dinner."
     ]
    }
   },
