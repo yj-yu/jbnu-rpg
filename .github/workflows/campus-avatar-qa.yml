@@ -6,6 +6,7 @@ on:
     paths:
       - 'campus-avatar.js'
       - 'campus-traffic.js'
+      - 'campus-tales.js'
       - 'server/index.js'
       - 'server/room.test.js'
       - 'tests/starter-entry.js'
